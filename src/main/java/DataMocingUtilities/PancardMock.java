@@ -2,7 +2,7 @@ package DataMocingUtilities;
 
 import org.mockito.Mockito;
 
-public class Pancard {
+public class PancardMock {
 
 	public String isvalid(String pncard) {
 
@@ -13,9 +13,9 @@ public class Pancard {
 		}
 	}
 
-	public static Pancard getMockObject()
+	public static PancardMock getMockObject()
 	{
-		Pancard mocobj = Mockito.mock(Pancard.class);
+		PancardMock mocobj = Mockito.mock(PancardMock.class);
 		
 		Mockito.when(mocobj.isvalid("ABCDE1234A"))
 				.thenReturn("Valid Pan Card");
